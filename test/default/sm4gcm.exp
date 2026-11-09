@@ -1,0 +1,5 @@
+SM4-GCM encrypt = 55201a92b5b4af186c8989a0d751685a98e83bbe5444a8a85eadb3348cf00d646924ef79002c1b32423e636b5f45432354537be4751b7c36
+Decrypt roundtrip test passed
+Tamper detection test passed
+Combined API test passed
+OK

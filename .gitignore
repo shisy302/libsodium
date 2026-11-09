@@ -103,6 +103,7 @@ test/default/box_easy
 test/default/box_easy2
 test/default/box_seal
 test/default/box_seed
+test/default/box_sm2sm4gcm
 test/default/box2
 test/default/box7
 test/default/box8
@@ -130,6 +131,7 @@ test/default/hash
 test/default/hash3
 test/default/hash_sha3256
 test/default/hash_sha3512
+test/default/hmacsm3
 test/default/ipcrypt
 test/default/kdf
 test/default/kdf_hkdf
@@ -166,12 +168,19 @@ test/default/secretbox_easy2
 test/default/secretbox2
 test/default/secretbox7
 test/default/secretbox8
+test/default/secretstream_sm4gcm
 test/default/secretstream_xchacha20poly1305
 test/default/shorthash
 test/default/sign
 test/default/sign2
 test/default/sign_mldsa44
 test/default/siphashx24
+test/default/sm2_kx
+test/default/sm2_scalarmult
+test/default/sm2_sign
+test/default/sm3
+test/default/sm4
+test/default/sm4gcm
 test/default/sodium_core
 test/default/sodium_utils
 test/default/sodium_utils2

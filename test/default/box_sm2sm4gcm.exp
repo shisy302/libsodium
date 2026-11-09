@@ -1,0 +1,6 @@
+shared key agreement test passed
+easy roundtrip test passed
+tamper detection test passed
+detached roundtrip test passed
+afternm roundtrip test passed
+OK

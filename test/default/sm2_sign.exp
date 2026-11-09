@@ -1,0 +1,6 @@
+seed keypair = 9637c2cbc7e4a86e989f11277b3e805476a09ff62c8515a49cf03a4edd53cdbe44de365637295da55cd7d3fd64502b5322d60e67252dc8735e63facce30e8cd8
+sk_to_pk test passed
+detached sign/verify test passed
+tamper detection test passed
+combined sign/open test passed
+OK

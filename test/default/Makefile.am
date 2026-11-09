@@ -25,6 +25,7 @@ EXTRA_DIST = \
 	box_easy2.exp \
 	box_seal.exp \
 	box_seed.exp \
+	box_sm2sm4gcm.exp \
 	chacha20.exp \
 	codecs.exp \
 	codecs2.exp \
@@ -48,6 +49,7 @@ EXTRA_DIST = \
 	hash3.exp \
 	hash_sha3256.exp \
 	hash_sha3512.exp \
+	hmacsm3.exp \
 	ipcrypt.exp \
 	kdf.exp \
 	kdf_hkdf.exp \
@@ -84,12 +86,19 @@ EXTRA_DIST = \
 	secretbox8.exp \
 	secretbox_easy.exp \
 	secretbox_easy2.exp \
+	secretstream_sm4gcm.exp \
 	secretstream_xchacha20poly1305.exp \
 	shorthash.exp \
 	sign.exp \
 	sign2.exp \
 	sign_mldsa44.exp \
 	siphashx24.exp \
+	sm2_kx.exp \
+	sm2_scalarmult.exp \
+	sm2_sign.exp \
+	sm3.exp \
+	sm4.exp \
+	sm4gcm.exp \
 	sodium_core.exp \
 	sodium_utils.exp \
 	sodium_utils2.exp \
@@ -132,6 +141,7 @@ DISTCLEANFILES = \
 	box_easy2.res \
 	box_seal.res \
 	box_seed.res \
+	box_sm2sm4gcm.res \
 	chacha20.res \
 	codecs.res \
 	codecs2.res \
@@ -156,6 +166,7 @@ DISTCLEANFILES = \
 	hash3.res \
 	hash_sha3256.res \
 	hash_sha3512.res \
+	hmacsm3.res \
 	ipcrypt.res \
 	kdf.res \
 	kdf_hkdf.res \
@@ -192,12 +203,19 @@ DISTCLEANFILES = \
 	secretbox8.res \
 	secretbox_easy.res \
 	secretbox_easy2.res \
+	secretstream_sm4gcm.res \
 	secretstream_xchacha20poly1305.res \
 	shorthash.res \
 	sign.res \
 	sign2.res \
 	sign_mldsa44.res \
 	siphashx24.res \
+	sm2_kx.res \
+	sm2_scalarmult.res \
+	sm2_sign.res \
+	sm3.res \
+	sm4.res \
+	sm4gcm.res \
 	sodium_core.res \
 	sodium_utils.res \
 	sodium_utils2.res \
@@ -250,6 +268,7 @@ TESTS_TARGETS = \
 	box_easy2 \
 	box_seal \
 	box_seed \
+	box_sm2sm4gcm \
 	chacha20 \
 	codecs \
 	codecs2 \
@@ -269,6 +288,7 @@ TESTS_TARGETS = \
 	hash3 \
 	hash_sha3256 \
 	hash_sha3512 \
+	hmacsm3 \
 	ipcrypt \
 	kdf \
 	kem \
@@ -297,11 +317,18 @@ TESTS_TARGETS = \
 	secretbox8 \
 	secretbox_easy \
 	secretbox_easy2 \
+	secretstream_sm4gcm \
 	secretstream_xchacha20poly1305 \
 	shorthash \
 	sign \
 	sign2 \
 	sign_mldsa44 \
+	sm2_kx \
+	sm2_scalarmult \
+	sm2_sign \
+	sm3 \
+	sm4 \
+	sm4gcm \
 	sodium_core \
 	sodium_utils \
 	sodium_version \
@@ -393,6 +420,9 @@ box_seal_LDADD            = $(TESTS_LDADD)
 box_seed_SOURCE           = cmptest.h box_seed.c
 box_seed_LDADD            = $(TESTS_LDADD)
 
+box_sm2sm4gcm_SOURCE      = cmptest.h box_sm2sm4gcm.c
+box_sm2sm4gcm_LDADD       = $(TESTS_LDADD)
+
 chacha20_SOURCE           = cmptest.h chacha20.c
 chacha20_LDADD            = $(TESTS_LDADD)
 
@@ -461,6 +491,9 @@ hash_sha3256_LDADD        = $(TESTS_LDADD)
 
 hash_sha3512_SOURCE       = cmptest.h hash_sha3512.c
 hash_sha3512_LDADD        = $(TESTS_LDADD)
+
+hmacsm3_SOURCE            = cmptest.h hmacsm3.c
+hmacsm3_LDADD             = $(TESTS_LDADD)
 
 ipcrypt_SOURCE            = cmptest.h ipcrypt.c
 ipcrypt_LDADD             = $(TESTS_LDADD)
@@ -570,6 +603,9 @@ secretbox_easy_LDADD      = $(TESTS_LDADD)
 secretbox_easy2_SOURCE    = cmptest.h secretbox_easy2.c
 secretbox_easy2_LDADD     = $(TESTS_LDADD)
 
+secretstream_sm4gcm_SOURCE = cmptest.h secretstream_sm4gcm.c
+secretstream_sm4gcm_LDADD  = $(TESTS_LDADD)
+
 secretstream_xchacha20poly1305_SOURCE = cmptest.h secretstream_xchacha20poly1305.c
 secretstream_xchacha20poly1305_LDADD  = $(TESTS_LDADD)
 
@@ -587,6 +623,24 @@ sign_mldsa44_LDADD        = $(TESTS_LDADD)
 
 siphashx24_SOURCE         = cmptest.h siphashx24.c
 siphashx24_LDADD          = $(TESTS_LDADD)
+
+sm2_kx_SOURCE             = cmptest.h sm2_kx.c
+sm2_kx_LDADD              = $(TESTS_LDADD)
+
+sm2_scalarmult_SOURCE     = cmptest.h sm2_scalarmult.c
+sm2_scalarmult_LDADD      = $(TESTS_LDADD)
+
+sm2_sign_SOURCE           = cmptest.h sm2_sign.c
+sm2_sign_LDADD            = $(TESTS_LDADD)
+
+sm3_SOURCE                = cmptest.h sm3.c
+sm3_LDADD                 = $(TESTS_LDADD)
+
+sm4_SOURCE                = cmptest.h sm4.c
+sm4_LDADD                 = $(TESTS_LDADD)
+
+sm4gcm_SOURCE             = cmptest.h sm4gcm.c
+sm4gcm_LDADD              = $(TESTS_LDADD)
 
 sodium_core_SOURCE        = cmptest.h sodium_core.c
 sodium_core_LDADD         = $(TESTS_LDADD)

@@ -14,15 +14,20 @@ libsodium_la_SOURCES = \
 	crypto_aead/aegis256/implementations.h \
 	crypto_aead/aes256gcm/aead_aes256gcm.c \
 	crypto_aead/chacha20poly1305/aead_chacha20poly1305.c \
+	crypto_aead/sm4gcm/aead_sm4gcm.c \
+	crypto_aead/sm4gcm/ref/aead_sm4gcm_ref.c \
+	crypto_aead/sm4gcm/ref/aead_sm4gcm_ref.h \
 	crypto_aead/xchacha20poly1305/aead_xchacha20poly1305.c \
 	crypto_auth/crypto_auth.c \
 	crypto_auth/hmacsha256/auth_hmacsha256.c \
 	crypto_auth/hmacsha512/auth_hmacsha512.c \
 	crypto_auth/hmacsha512256/auth_hmacsha512256.c \
+	crypto_auth/hmacsm3/auth_hmacsm3.c \
 	crypto_box/crypto_box.c \
 	crypto_box/crypto_box_easy.c \
 	crypto_box/crypto_box_seal.c \
 	crypto_box/curve25519xsalsa20poly1305/box_curve25519xsalsa20poly1305.c \
+	crypto_box/sm2sm4gcm/box_sm2sm4gcm.c \
 	crypto_core/ed25519/core_h2c.c \
 	crypto_core/ed25519/core_h2c.h \
 	crypto_core/ed25519/ref10/ed25519_ref10.c \
@@ -36,6 +41,13 @@ libsodium_la_SOURCES = \
 	crypto_core/keccak1600/armsha3/keccak1600_armsha3.c \
 	crypto_core/keccak1600/armsha3/keccak1600_armsha3.h \
 	crypto_core/salsa/ref/core_salsa_ref.c \
+	crypto_core/sm2/ref/constants.h \
+	crypto_core/sm2/ref/fe.c \
+	crypto_core/sm2/ref/fe.h \
+	crypto_core/sm2/ref/ge.c \
+	crypto_core/sm2/ref/ge.h \
+	crypto_core/sm4/ref/core_sm4_ref.c \
+	crypto_core/sm4/ref/core_sm4_ref.h \
 	crypto_core/softaes/softaes.c \
 	crypto_generichash/crypto_generichash.c \
 	crypto_generichash/blake2b/generichash_blake2.c \
@@ -52,6 +64,8 @@ libsodium_la_SOURCES = \
 	crypto_hash/sha512/hash_sha512.c \
 	crypto_hash/sha512/cp/hash_sha512_cp.c \
 	crypto_hash/sha3/hash_sha3.c \
+	crypto_hash/sm3/hash_sm3.c \
+	crypto_hash/sm3/ref/hash_sm3_ref.c \
 	crypto_ipcrypt/crypto_ipcrypt.c \
 	crypto_ipcrypt/ipcrypt_soft.c \
 	crypto_ipcrypt/ipcrypt_soft.h \
@@ -66,6 +80,7 @@ libsodium_la_SOURCES = \
 	crypto_kem/mlkem768/ref/kem_mlkem768_ref.h \
 	crypto_kem/xwing/kem_xwing.c \
 	crypto_kx/crypto_kx.c \
+	crypto_kx/sm2/kx_sm2.c \
 	crypto_onetimeauth/crypto_onetimeauth.c \
 	crypto_onetimeauth/poly1305/onetimeauth_poly1305.c \
 	crypto_onetimeauth/poly1305/onetimeauth_poly1305.h \
@@ -93,9 +108,13 @@ libsodium_la_SOURCES = \
 	crypto_scalarmult/curve25519/ref10/x25519_ref10.h \
 	crypto_scalarmult/curve25519/scalarmult_curve25519.c \
 	crypto_scalarmult/curve25519/scalarmult_curve25519.h \
+	crypto_scalarmult/sm2/scalarmult_sm2.c \
+	crypto_scalarmult/sm2/ref/scalarmult_sm2_ref.c \
+	crypto_scalarmult/sm2/ref/scalarmult_sm2_ref.h \
 	crypto_secretbox/crypto_secretbox.c \
 	crypto_secretbox/crypto_secretbox_easy.c \
 	crypto_secretbox/xsalsa20poly1305/secretbox_xsalsa20poly1305.c \
+	crypto_secretstream/sm4gcm/secretstream_sm4gcm.c \
 	crypto_secretstream/xchacha20poly1305/secretstream_xchacha20poly1305.c \
 	crypto_shorthash/crypto_shorthash.c \
 	crypto_shorthash/siphash24/shorthash_siphash24.c \
@@ -110,6 +129,9 @@ libsodium_la_SOURCES = \
 	crypto_sign/mldsa44/sign_mldsa44.c \
 	crypto_sign/mldsa44/ref/sign_mldsa44_ref.c \
 	crypto_sign/mldsa44/ref/sign_mldsa44_ref.h \
+	crypto_sign/sm2/sign_sm2.c \
+	crypto_sign/sm2/ref/sign_sm2_ref.c \
+	crypto_sign/sm2/ref/sign_sm2_ref.h \
 	crypto_stream/chacha20/stream_chacha20.c \
 	crypto_stream/chacha20/stream_chacha20.h \
 	crypto_stream/chacha20/ref/chacha20_ref.h \
@@ -117,6 +139,10 @@ libsodium_la_SOURCES = \
 	crypto_stream/crypto_stream.c \
 	crypto_stream/salsa20/stream_salsa20.c \
 	crypto_stream/salsa20/stream_salsa20.h \
+	crypto_stream/sm4/stream_sm4.c \
+	crypto_stream/sm4/stream_sm4.h \
+	crypto_stream/sm4/ref/stream_sm4_ref.c \
+	crypto_stream/sm4/ref/stream_sm4_ref.h \
 	crypto_stream/xsalsa20/stream_xsalsa20.c \
 	crypto_verify/verify.c \
 	crypto_xof/shake128/xof_shake128.c \
